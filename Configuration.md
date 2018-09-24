@@ -8,10 +8,10 @@ Parameters | Type | Default | Description
 **`fps`** | number | `30` | The number of frames per second
 **`increment`** | number | `1` | The incrementation between frames
 **`input`** | string | `"Hello World"` | The input to display on the board
-**`padding`** | Padding | `[0, 4]` | The board's padding
-**`panelType`** | PanelType | `PanelType.SideScrollingPanel` | The panel's scrolling logic
+**`padding`** | [Padding](Padding) | `[0, 4]` | The board's padding
+**`panelType`** | [PanelType](PanelType) | `PanelType.SideScrollingPanel` | The panel's scrolling logic
 **`pathCharacters`** | boolean | `"alphabet.json"` | The path to the json file containing details about the characters
-**`renderer`** | Renderer | `8` | The panel renderer
+**`renderer`** | [Renderer](Renderer) | `8` | The panel renderer
 **`reverse`** | boolean | `false` | Whether the scrolling sequence is reversed
 **`spacing`** | number | `2` | The space between characters on the board
 **`panelWidth`** | number | `80` | The width of the viewport (panel)
