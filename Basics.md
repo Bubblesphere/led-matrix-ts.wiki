@@ -1,4 +1,3 @@
-# Basics
 Check out src/demos/basics for more details
 
 **html**
