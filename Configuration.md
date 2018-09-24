@@ -15,6 +15,23 @@ Parameters | Type | Default | Description
 **`reverse`** | `boolean` | `false` | Whether the scrolling sequence is reversed
 **`spacing`** | `number` | `2` | The space between characters on the board
 **`panelWidth`** | `number` | `80` | The width of the viewport (panel)
+### Example
+```ts
+const ledMatrix = new LedMatrix({
+  fps: 60,
+  increment: 1,
+  input: "Test",
+  padding: [0, 5],
+  panelType: PanelType.SideScrollingPanel,
+  panelWidth: 60,
+  pathCharacters: "alphabet.json",
+  renderer: new CanvaRenderers.Rect({
+    canva: document.getElementById("led-matrix") as HTMLCanvasElement
+  }),
+  reverse: false,
+  spacing: 1
+});
+```
 
 ## Properties
 Property | Get | Set
