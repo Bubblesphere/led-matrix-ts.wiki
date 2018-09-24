@@ -5,4 +5,7 @@
   * [Padding](Padding)
   * [PanelType](PanelType)
   * [Renderer](Renderer)
+* Concepts
+  * [Board](Board)
+  * [Panel](Panel)
 * [Installation](Installation)
