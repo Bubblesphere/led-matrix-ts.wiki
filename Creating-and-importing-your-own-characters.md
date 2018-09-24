@@ -1,5 +1,7 @@
 You can import your own characters via a `.json` file using the `pathCharacters` parameter when calling the constructor of `LedMatrix`.
 
+Check out src/demos/alphabet for more details
+
 **Schema**
 ```json
 {
