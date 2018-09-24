@@ -1,4 +1,4 @@
-Check out src/demos/basics for more details
+Check out `src/demos/basics` for more details
 
 **html**
 ```html
