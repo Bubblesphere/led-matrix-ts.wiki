@@ -1,3 +1,8 @@
+# Size
+18.31 KB
+
+4.08 KB (Gzipped)
+
 # via npm
 
 `npm install led-matrix-ts`
