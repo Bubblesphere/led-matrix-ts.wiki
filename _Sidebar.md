@@ -2,4 +2,7 @@
 * [Basics](Basics)
 * [Creating and importing your own characters](Creating-and-importing-your-own-characters)
 * [Configuration](Configuration)
+  * [Padding](Padding)
+  * [PanelType](PanelType)
+  * [Renderer](Renderer)
 * [Installation](Installation)
