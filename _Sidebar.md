@@ -1,4 +1,4 @@
-[Menu](Menu)
+[Home](Home)
 * [Basics](Basics)
 * [Creating and importing your own characters](Creating-and-importing-your-own-characters)
 * [Configuration](Configuration)
