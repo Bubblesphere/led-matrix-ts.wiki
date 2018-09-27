@@ -10,11 +10,13 @@ Parameters | Type | Default | Description
 **`input`** | `string` | `"Hello World"` | The input to display on the board
 **`padding`** | [`Padding`](Padding) | `[0, 4]` | The board's padding
 **`panelType`** | [`PanelType`](PanelType) | `PanelType.SideScrollingPanel` | The panel's scrolling logic
+**`panelWidth`** | `number` | `80` | The width of the viewport (panel)
 **`pathCharacters`** | `boolean` | `"alphabet.json"` | The path to the json file containing details about the characters
 **`renderer`** | [`Renderer`](Renderer) | `8` | The panel renderer
 **`reverse`** | `boolean` | `false` | Whether the scrolling sequence is reversed
+**`size`** | `number` | `1` | The resolution of the based on the initial characters
 **`spacing`** | `number` | `2` | The space between characters on the board
-**`panelWidth`** | `number` | `80` | The width of the viewport (panel)
+
 ### Example
 ```ts
 const ledMatrix = new LedMatrix({
@@ -29,6 +31,7 @@ const ledMatrix = new LedMatrix({
     canva: document.getElementById("led-matrix") as HTMLCanvasElement
   }),
   reverse: false,
+  size: 1
   spacing: 1
 });
 ```
@@ -36,18 +39,19 @@ const ledMatrix = new LedMatrix({
 ## Properties
 Property | Get | Set
 --- | --- | ---
-index | <ul><li>- [x] </li></ul> | 
-spacing | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
-padding | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
-width | <ul><li>- [x] </li></ul> | 
-height | <ul><li>- [x] </li></ul> |
-input | | <ul><li>- [x] </li></ul>
-panelType | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
-renderer | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
 fps | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+height | <ul><li>- [x] </li></ul> |
 increment | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
-reverse | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+index | <ul><li>- [x] </li></ul> | 
+input | | <ul><li>- [x] </li></ul>
+padding | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+panelType | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
 panelWidth | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+renderer | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+reverse | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+spacing | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+size | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul>
+width | <ul><li>- [x] </li></ul> | 
 
 ## Methods
 Method | Description
